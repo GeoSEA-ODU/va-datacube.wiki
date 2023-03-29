@@ -5,7 +5,7 @@ out of date in this wiki, please feel free to make an edit!
 
 License: All code in this repository is licensed under 
 the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0). 
-Digital Earth Australia data is licensed under the 
+Virginia Data Cube data is licensed under the 
 [Creative Commons by Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
 Contact: If you need assistance with any of the Jupyter Notebooks 
