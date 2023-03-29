@@ -22,15 +22,3 @@
 ## VA Data Cube template notebook
 
 When writing notebooks for your own analyses, copy and rename the [VA Data Cube Notebooks template notebook](https://github.com/GeoSEA-ODU/va-datacube/blob/main/Template_General.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks.
-
-
-***
-
-
-![image](https://user-images.githubusercontent.com/44413723/228581577-06befea0-7e3d-430b-bc2b-e3f54c435d64.png)
-
-Updating this wiki: If you notice anything incorrect or out of date in this wiki, please feel free to make an edit!
-
-License: All code in this repository is licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0). Digital Earth Australia data is licensed under the [Creative Commons by Attribution 4.0 license](https://creativecommons.org/licenses/by/4.0/).
-
-Contact: If you need assistance with any of the Jupyter Notebooks or Python code in this repository, please post a question on the [Open Data Cube Slack channel](http://slack.opendatacube.org/) or on the [GIS Stack Exchange](https://gis.stackexchange.com/questions/ask?tags=open-data-cube) using the open-data-cube tag (you can view [previously asked questions here](https://gis.stackexchange.com/questions/tagged/open-data-cube)). If you would like to report an issue with any notebook, you can [file one on Github](https://github.com/GeoscienceAustralia/dea-notebooks/issues/new).
